@@ -1,0 +1,379 @@
+<svg width="690" height="130" viewBox="0 0 1560 294" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="vpgpnk4">
+   
+   <defs>
+      <path id="E062-vpgpnk4" transform="scale(1,-1)" d="M 599 -161 Q 582 -144 582 -120 Q 582 -96 599 -79 Q 616 -62 640 -62 Q 664 -62 681 -79 Q 698 -96 698 -120 Q 698 -144 681 -161 Q 664 -178 640 -178 Q 616 -178 599 -161 Z M 599 79 Q 582 96 582 120 Q 582 144 599 161 Q 616 178 640 178 Q 664 178 681 161 Q 698 144 698 120 Q 698 96 681 79 Q 664 62 640 62 Q 616 62 599 79 Z M 158 96 Q 196 96 215.5 85 Q 235 74 246 47 L 262 8 Q 262 -18 255 -32 Q 251 -46 236 -63 Q 195 -106 152 -106 Q 113 -106 90.5 -96.5 Q 68 -87 40 -62 Q 5 -31 5 38 Q 5 95 37 150 Q 79 223 174 243 L 210 249 L 236 251 Q 448 251 510 69 Q 528 17 528 -38 Q 528 -178 460 -288 Q 342 -480 48 -576 L 18 -581 Q 4 -581 4 -573 Q 7 -564 14 -557 Q 84 -527 110 -513 L 188 -470 Q 336 -382 385 -212 Q 403 -148 407 -112 Q 412 -79 413 -73 Q 404 18 390 67 Q 382 95 374 107 Q 364 121 343 141 Q 293 185 225 185 Q 153 185 112 157 Q 70 128 70 84 L 70 68 Q 71 66 72.5 62 Q 74 58 74 57 Q 117 96 158 96 Z" />
+      <path id="E084-vpgpnk4" transform="scale(1,-1)" d="M 20 -78 Q 82 -7 110.5 64.5 Q 139 136 154 251 L 324 251 Q 315 229 277.5 173 Q 240 117 225 100 L 141 3 Q 88 -55 61 -78 L 223 -78 L 223 24 L 350 147 L 350 -78 L 407 -78 L 407 -117 L 350 -117 L 350 -151 Q 350 -216 407 -216 L 407 -250 L 163 -250 L 163 -214 Q 197 -214 210 -197 Q 223 -180 223 -144 L 223 -117 L 20 -117 L 20 -78 Z" />
+      <path id="E0A2-vpgpnk4" transform="scale(1,-1)" d="M 198 133 Q 281 133 343 97.5 Q 405 62 405 0 Q 405 -64 337 -98.5 Q 269 -133 178 -133 Q 99 -133 49.5 -98 Q 0 -63 0 0 Q 0 63 57 98 Q 114 133 198 133 Z M 293 -21 Q 293 -1 285 23 Q 274 53 252 77 Q 222 108 184 108 L 164 106 Q 141 98 128 78 Q 125 71 120 54 Q 117 44 117 27 Q 117 4 126 -30 Q 135 -63 160 -85 Q 183 -108 222 -108 Q 224 -108 240 -106 Q 268 -99 280 -76 Q 293 -52 293 -21 Z" />
+      <path id="E0A4-vpgpnk4" transform="scale(1,-1)" d="M 0 -39 Q 0 20 56 76.5 Q 112 133 200 133 Q 250 133 282 107 Q 314 81 314 38 Q 314 -26 246.5 -79.5 Q 179 -133 96 -133 Q 0 -133 0 -39 Z" />
+   </defs>
+   <style type="text/css">#vpgpnk4 g.ending, #vpgpnk4 g.fing, #vpgpnk4 g.reh, #vpgpnk4 g.tempo {font-weight:bold;}#vpgpnk4 g.dir, #vpgpnk4 g.dynam, #vpgpnk4 g.mNum {font-style:italic;}#vpgpnk4 g.label {font-weight:normal;}#vpgpnk4 ellipse, #vpgpnk4 path, #vpgpnk4 polygon, #vpgpnk4 polyline, #vpgpnk4 rect {stroke:currentColor}#vpgpnk4 g.cursor {fill:dodgerblue; color:dodgerblue;}#vpgpnk4 g.cursor.chord {fill:limegreen; color:limegreen;}#vpgpnk4 g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, Tinos, serif" viewBox="0 0 15600 2940">
+      <g class="page-margin" transform="translate(200, 300)">
+         <g id="w1um8x3s" class="mdiv pageMilestone" />
+         <g id="x12zialt" class="score pageMilestone" />
+         <g id="f1mywizt" class="system">
+            <g id="m10ln93h" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="n1u6p32t" class="measure">
+               <g id="w7o4bju" class="staff">
+                  <path d="M0 694 L3254 694" stroke-width="13" />
+                  <path d="M0 874 L3254 874" stroke-width="13" />
+                  <path d="M0 1054 L3254 1054" stroke-width="13" />
+                  <path d="M0 1234 L3254 1234" stroke-width="13" />
+                  <path d="M0 1414 L3254 1414" stroke-width="13" />
+                  <g id="nkgwwbr" class="clef">
+                     <use xlink:href="#E062-vpgpnk4" transform="translate(88, 874) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="o1mndbhq" class="keySig" />
+                  <g id="p2soelu" class="meterSig">
+                     <use xlink:href="#E084-vpgpnk4" transform="translate(755, 874) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-vpgpnk4" transform="translate(755, 1234) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="xhvjijq" class="layer">
+                     <g id="lh_patterns-0" class="chord">
+                        <g id="lh_patterns-0n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-vpgpnk4" transform="translate(1351, 1144) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-0n1" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-vpgpnk4" transform="translate(1351, 964) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-0n2" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A2-vpgpnk4" transform="translate(1351, 784) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="c1a6vqkv" class="fing">
+                  <text x="1496" y="2280" text-anchor="middle" font-size="0px">
+                     <tspan id="d1cm4onv" class="text">
+                        <tspan font-size="303px">5</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="etns56m" class="fing">
+                  <text x="1496" y="1971" text-anchor="middle" font-size="0px">
+                     <tspan id="f5ughdx" class="text">
+                        <tspan font-size="303px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="g18w18in" class="fing">
+                  <text x="1496" y="1660" text-anchor="middle" font-size="0px">
+                     <tspan id="humwmas" class="text">
+                        <tspan font-size="303px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="iqdp42y" class="dir">
+                  <text x="1351" y="562" font-size="0px">
+                     <tspan id="ja6w47l" class="text">
+                        <tspan font-size="405px">Block</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="k747eiz" class="tempo">
+                  <text x="789" y="649" font-size="0px" />
+               </g>
+               <g id="v1i7ptjx" class="barLine">
+                  <path d="M3241 694 L3241 1414" stroke-width="27" />
+               </g>
+            </g>
+            <g id="lmo40cv" class="measure">
+               <g id="upki2xk" class="staff">
+                  <path d="M3254 694 L6761 694" stroke-width="13" />
+                  <path d="M3254 874 L6761 874" stroke-width="13" />
+                  <path d="M3254 1054 L6761 1054" stroke-width="13" />
+                  <path d="M3254 1234 L6761 1234" stroke-width="13" />
+                  <path d="M3254 1414 L6761 1414" stroke-width="13" />
+                  <g id="vdamscg" class="layer">
+                     <g id="lh_patterns-1n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(3468, 1144) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="l1wqgrok" class="stem">
+                           <path d="M3685 1116 L3685 514" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="lh_patterns-2n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(4288, 964) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="m1xntbbe" class="stem">
+                           <path d="M4297 992 L4297 1594" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="lh_patterns-3n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(5108, 784) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="npwsi9l" class="stem">
+                           <path d="M5117 812 L5117 1414" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="lh_patterns-4n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(5928, 964) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="oxlff" class="stem">
+                           <path d="M5937 992 L5937 1594" stroke-width="18" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="a1bvvjlu" class="fing">
+                  <text x="3581" y="1658" text-anchor="middle" font-size="0px">
+                     <tspan id="bix8552" class="text">
+                        <tspan font-size="303px">5</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="c1iucove" class="fing">
+                  <text x="4447" y="1660" text-anchor="middle" font-size="0px">
+                     <tspan id="d5jsmgv" class="text">
+                        <tspan font-size="303px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="e1sioae4" class="fing">
+                  <text x="5221" y="1660" text-anchor="middle" font-size="0px">
+                     <tspan id="f17vskmp" class="text">
+                        <tspan font-size="303px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="gdwklbn" class="fing">
+                  <text x="6087" y="1660" text-anchor="middle" font-size="0px">
+                     <tspan id="h1jhe91e" class="text">
+                        <tspan font-size="303px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="i1opvx6v" class="dir">
+                  <text x="3468" y="373" font-size="0px">
+                     <tspan id="jajdvv5" class="text">
+                        <tspan font-size="405px">Broken</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="t143151r" class="barLine">
+                  <path d="M6748 694 L6748 1414" stroke-width="27" />
+               </g>
+            </g>
+            <g id="k1kpb7xd" class="measure">
+               <g id="t1r139vk" class="staff">
+                  <path d="M6761 694 L11266 694" stroke-width="13" />
+                  <path d="M6761 874 L11266 874" stroke-width="13" />
+                  <path d="M6761 1054 L11266 1054" stroke-width="13" />
+                  <path d="M6761 1234 L11266 1234" stroke-width="13" />
+                  <path d="M6761 1414 L11266 1414" stroke-width="13" />
+                  <g id="uus23nn" class="layer">
+                     <g id="vt99cma" class="beam">
+                        <polygon points="6975,1684 8598,1504 8598,1414 6975,1594" />
+                        <g id="lh_patterns-5n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(6975, 1144) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="poqx785" class="stem">
+                              <path d="M6984 1172 L6984 1666" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-6n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(7510, 784) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="q2ny6n4" class="stem">
+                              <path d="M7519 812 L7519 1606" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-7n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(8045, 964) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="r1v3mnex" class="stem">
+                              <path d="M8054 992 L8054 1546" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-8n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(8580, 784) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="skycp6r" class="stem">
+                              <path d="M8589 812 L8589 1486" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                     <g id="av7ftgq" class="beam">
+                        <polygon points="9114,1684 10737,1504 10737,1414 9114,1594" />
+                        <g id="lh_patterns-9n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(9114, 1144) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="t1lsfnu6" class="stem">
+                              <path d="M9123 1172 L9123 1666" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-10n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(9649, 784) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="u159dlbx" class="stem">
+                              <path d="M9658 812 L9658 1606" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-11n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(10184, 964) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="v2lap6f" class="stem">
+                              <path d="M10193 992 L10193 1546" stroke-width="18" />
+                           </g>
+                        </g>
+                        <g id="lh_patterns-12n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(10719, 784) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="w11l5100" class="stem">
+                              <path d="M10728 812 L10728 1486" stroke-width="18" />
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="ft1ui7b" class="fing">
+                  <text x="7088" y="1928" text-anchor="middle" font-size="0px">
+                     <tspan id="g81czb8" class="text">
+                        <tspan font-size="303px">5</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="h10xa7z9" class="fing">
+                  <text x="7623" y="1871" text-anchor="middle" font-size="0px">
+                     <tspan id="i15v17v2" class="text">
+                        <tspan font-size="303px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="j1czleae" class="fing">
+                  <text x="8158" y="1812" text-anchor="middle" font-size="0px">
+                     <tspan id="k13970l1" class="text">
+                        <tspan font-size="303px">3</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="l15jc8pq" class="fing">
+                  <text x="8693" y="1752" text-anchor="middle" font-size="0px">
+                     <tspan id="m14pylp4" class="text">
+                        <tspan font-size="303px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="ne7tf0s" class="dir">
+                  <text x="6975" y="562" font-size="0px">
+                     <tspan id="o9xios3" class="text">
+                        <tspan font-size="405px">Alberti</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="s3oh6tv" class="barLine">
+                  <path d="M11253 694 L11253 1414" stroke-width="27" />
+               </g>
+            </g>
+            <g id="p1i5fp3z" class="measure">
+               <g id="y753ef6" class="staff">
+                  <path d="M11266 694 L15201 694" stroke-width="13" />
+                  <path d="M11266 874 L15201 874" stroke-width="13" />
+                  <path d="M11266 1054 L15201 1054" stroke-width="13" />
+                  <path d="M11266 1234 L15201 1234" stroke-width="13" />
+                  <path d="M11266 1414 L15201 1414" stroke-width="13" />
+                  <g class="ledgerLines above">
+                     <path d="M13205 514 L13527 514" stroke-width="22" />
+                  </g>
+                  <g id="z4ry9vj" class="layer">
+                     <g id="lh_patterns-13n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(11480, 1144) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="x18yfesj" class="stem">
+                           <path d="M11697 1116 L11697 514" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="lh_patterns-14n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(12367, 784) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="y1u571hd" class="stem">
+                           <path d="M12376 812 L12376 1414" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="lh_patterns-15n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(13253, 514) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="z1r4ylgk" class="stem">
+                           <path d="M13262 542 L13262 1144" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="lh_patterns-16n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(14140, 784) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="a8y9xdu" class="stem">
+                           <path d="M14149 812 L14149 1414" stroke-width="18" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="ea6j655" class="fing">
+                  <text x="11593" y="1658" text-anchor="middle" font-size="0px">
+                     <tspan id="fgfm2wq" class="text">
+                        <tspan font-size="303px">5</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="g140h543" class="fing">
+                  <text x="12480" y="1660" text-anchor="middle" font-size="0px">
+                     <tspan id="h1pksjfz" class="text">
+                        <tspan font-size="303px">2</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="i1wwaxdz" class="fing">
+                  <text x="13366" y="1660" text-anchor="middle" font-size="0px">
+                     <tspan id="j19jb9j1" class="text">
+                        <tspan font-size="303px">1</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="kjlidb2" class="fing">
+                  <text x="14253" y="1660" text-anchor="middle" font-size="0px">
+                     <tspan id="l16bwvvk" class="text">
+                        <tspan font-size="303px">2</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="mabasbn" class="dir">
+                  <text x="11480" y="286" font-size="0px">
+                     <tspan id="n1itnd4r" class="text">
+                        <tspan font-size="405px">Root, fifth, octave</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="xxfbog4" class="barLine">
+                  <path d="M15026 694 L15026 1414" stroke-width="27" />
+                  <path d="M15156 694 L15156 1414" stroke-width="90" />
+               </g>
+            </g>
+            <g id="vv3ybal" class="systemMilestoneEnd m10ln93h" />
+         </g>
+         <g id="wr3ezde" class="pageMilestoneEnd x12zialt" />
+         <g id="xn7jzo6" class="pageMilestoneEnd w1um8x3s" />
+      </g>
+   </svg>
+</svg>
