@@ -8,6 +8,8 @@ This repo is one free guide in the Pro Enough series by Sam Posten (ProEnough LL
 
 If the repo has `figures/make_figures.py`, figures are generated too. A figure fix changes only that script, never the image files.
 
+Music is generated too: the notes, rhythms and fingerings live in `code/music.py`, and `code/engrave.py` checks them and writes the `figures/mus_*.svg` images and `code/midi/` files. A wrong note is fixed only in `code/music.py`.
+
 ## Sending a fix
 
 - **One fix per PR,** on its own branch from the latest `main`, for example `fix/s12-boil-time`. Title it `§N: <what changed>`.

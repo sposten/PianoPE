@@ -118,7 +118,7 @@ Fingerings are suggestions with reasons behind them. Hands vary. If you have sma
 
 #### Listening to them
 
-Every example also comes as a **MIDI file**, a tiny file that tells a computer which notes to play. They're in the guide's repository, under `code/midi/`, and each caption gives the file name. Open one in GarageBand on a Mac, in the free notation program MuseScore Studio on any computer, or in any music app that imports MIDI. Listen before you play. Knowing how it should sound isn't cheating; it's what teachers do when they say "let me play it for you."
+Every example also comes as a **MIDI file**, a tiny file that tells a computer which notes to play. They're in the guide's repository, [github.com/sposten/PianoPE](https://github.com/sposten/PianoPE), under `code/midi/`, and each caption gives the file name. Open one in GarageBand on a Mac, in the free notation program MuseScore Studio on any computer, or in any music app that imports MIDI. Listen before you play. Knowing how it should sound isn't cheating; it's what teachers do when they say "let me play it for you."
 
 MIDI playback is perfectly even and a bit robotic. Treat it as a reference for notes and rhythm, not for musical taste.
 
